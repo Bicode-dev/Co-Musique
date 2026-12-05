@@ -6,7 +6,7 @@ garder.**
 Un lecteur audio pour Windows, Linux et Android. Pas de compte, pas
 d'abonnement, pas de publicité, pas de télémétrie.
 
-![version](https://img.shields.io/badge/version-1.12.1-8B929C)
+![version](https://img.shields.io/badge/version-1.13.0-8B929C)
 ![plateformes](https://img.shields.io/badge/Windows%20·%20Linux%20·%20Android-8FA0B5)
 ![bêta](https://img.shields.io/badge/bêta-à%20tester-F5C542)
 
@@ -19,9 +19,9 @@ d'abonnement, pas de publicité, pas de télémétrie.
 
 ## Aperçu
 
-<img src="images/01-accueil.png" width="820" alt="Accueil sur PC : la piste en cours en grand, six morceaux tirés au hasard, les derniers ajouts ; à droite, le panneau qui réunit la file d'attente et les téléchargements.">
+<img src="images/01-accueil.png" width="820" alt="Accueil sur PC : la recherche unique, la piste en cours en grand, six morceaux tirés au hasard, les derniers ajouts ; à droite, le panneau qui réunit la file d'attente et les téléchargements.">
 
-*Accueil sur PC : la piste en cours en grand, six morceaux tirés au hasard, les derniers ajouts ; à droite, le panneau qui réunit la file d'attente et les téléchargements.*
+*Accueil sur PC : la recherche unique, la piste en cours en grand, six morceaux tirés au hasard, les derniers ajouts ; à droite, le panneau qui réunit la file d'attente et les téléchargements.*
 
 <img src="images/02-bibliotheque.png" width="820" alt="Bibliothèque sur PC : toutes les pistes avec leur pochette, leur album et leur durée, le tri au choix, « Tout lire » et « Mélanger » ; la piste en cours est surlignée.">
 
@@ -35,17 +35,17 @@ d'abonnement, pas de publicité, pas de télémétrie.
 
 *Le même panneau, onglet Téléchargements : en cours, en attente, en échec et terminés, chacun avec ses boutons, et la file retrouvée après une fermeture.*
 
-<img src="images/05-telephone.png" width="280" alt="Co-Musique sur téléphone : l'accueil, le lecteur en capsule (un appui l'ouvre, un glissé change de morceau) et les cinq onglets en verre — Accueil, Bibliothèque, En ligne, Radios, Plus.">
+<img src="images/05-telephone.png" width="280" alt="Co-Musique sur téléphone : la recherche unique, les morceaux écoutés récemment, le lecteur en capsule (un appui l'ouvre, un glissé change de morceau) et les cinq onglets en verre — Accueil, Bibliothèque, En ligne, Radios, Plus.">
 
-*Co-Musique sur téléphone : l'accueil, le lecteur en capsule (un appui l'ouvre, un glissé change de morceau) et les cinq onglets en verre — Accueil, Bibliothèque, En ligne, Radios, Plus.*
+*Co-Musique sur téléphone : la recherche unique, les morceaux écoutés récemment, le lecteur en capsule (un appui l'ouvre, un glissé change de morceau) et les cinq onglets en verre — Accueil, Bibliothèque, En ligne, Radios, Plus.*
 
 <img src="images/06-radios.png" width="820" alt="Les radios : recherche pendant la frappe, genres, onglets Découvrir et Favoris, une carte par station avec son format et son débit.">
 
 *Les radios : recherche pendant la frappe, genres, onglets Découvrir et Favoris, une carte par station avec son format et son débit.*
 
-<img src="images/07-paroles.png" width="820" alt="Les paroles synchronisées, à la place de la pochette : la ligne chantée est mise en avant et reste au centre, un appui sur une ligne y amène la lecture.">
+<img src="images/07-paroles.png" width="820" alt="Les paroles synchronisées, à la place de la pochette : la ligne chantée est mise en avant et reste au centre, un appui sur une ligne y amène la lecture, et un décalage se rattrape d'un appui.">
 
-*Les paroles synchronisées, à la place de la pochette : la ligne chantée est mise en avant et reste au centre, un appui sur une ligne y amène la lecture.*
+*Les paroles synchronisées, à la place de la pochette : la ligne chantée est mise en avant et reste au centre, un appui sur une ligne y amène la lecture, et un décalage se rattrape d'un appui.*
 
 <img src="images/08-artiste.png" width="820" alt="Le profil d'un artiste dans En ligne : ses morceaux populaires et récents, « Tout lire » et « Mélanger ».">
 
@@ -81,9 +81,21 @@ applications, dont trois veulent un compte et deux vous montrent des pubs.
 
 - **« Lire » joue en ligne tout de suite**, sans rien télécharger — et on peut
   avancer dans le morceau. La flèche à côté le garde hors ligne, en MP3.
-- **Les paroles synchronisées** (écran de lecture, bouton « Paroles ») : la
-  ligne chantée s'allume et reste au centre, un appui sur une ligne y amène
-  la lecture. Elles viennent de LrcLib, une base ouverte et gratuite.
+- **Une recherche unique** : votre bibliothèque, YouTube et les radios
+  répondent ensemble, depuis la barre de l'accueil (Ctrl+K sur PC).
+- **Lancer une radio à partir d'un morceau** : des morceaux proches, sans fin,
+  depuis le menu « … » d'un morceau ou l'écran de lecture.
+- **Les paroles synchronisées** (bouton en haut à droite de l'écran de
+  lecture) : la ligne chantée s'allume et reste au centre, un appui sur une
+  ligne y amène la lecture. Elles viennent de LrcLib, une base ouverte et
+  gratuite, ou des sous-titres de la vidéo YouTube quand LrcLib ne les a pas.
+  Un décalage se rattrape à la demi-seconde près, et reste retenu.
+- **Un égaliseur à cinq bandes** et ses préréglages, et **le même volume pour
+  tous les morceaux** : fini les vidéos trop fortes ou trop faibles.
+- **Les albums s'enchaînent sans blanc** entre deux fichiers de votre
+  bibliothèque : un live ou une symphonie d'un seul tenant.
+- **La file d'attente au doigt** : glisser un morceau pour le déplacer, sur le
+  côté pour le retirer.
 - **Le profil des artistes** dans « En ligne » : les artistes trouvés par une
   recherche, et un clic sur un nom ouvre sa page — ses morceaux populaires et
   récents, à lire d'un coup ou au hasard.
@@ -166,7 +178,7 @@ teintes dans les réglages si ça ne vous va pas.)
 
 ### Windows — le plus simple
 
-Téléchargez `comusique-v1.12.1.exe` et lancez-le. Installation dans votre
+Téléchargez `comusique-v1.13.0.exe` et lancez-le. Installation dans votre
 profil, **aucun droit administrateur**. L'outil de récupération est livré
 avec : la partie « En ligne » marche tout de suite.
 
@@ -176,7 +188,7 @@ avec : la partie « En ligne » marche tout de suite.
 
 ### Windows — version portable (un seul .exe)
 
-Téléchargez `comusique-v1.12.1-standalone-portable.exe`, posez-le où vous
+Téléchargez `comusique-v1.13.0-standalone-portable.exe`, posez-le où vous
 voulez (une clé USB, par exemple) et lancez-le. Au premier lancement,
 Co-Musique demande :
 
@@ -193,7 +205,7 @@ toute seule, en remplaçant son `.exe`, sans rien installer.
 
 ### Android
 
-Installez `comusique-v1.12.1.apk`. Autorisez l'accès aux fichiers audio quand on
+Installez `comusique-v1.13.0.apk`. Autorisez l'accès aux fichiers audio quand on
 vous le demande : sans ça, Android renvoie une liste vide sans rien dire et la
 bibliothèque paraît cassée.
 
@@ -214,8 +226,8 @@ Il faut relancer l'application après l'avoir accordée.
 ### Linux
 
 ```bash
-tar xzf comusique-v1.12.1-linux-x64.tar.gz
-cd comusique-v1.12.1-linux-x64
+tar xzf comusique-v1.13.0-linux-x64.tar.gz
+cd comusique-v1.13.0-linux-x64
 ./install.sh          # aucun sudo
 ```
 
@@ -275,7 +287,7 @@ Trois choses, dans l'ordre d'utilité :
 ### Ce sur quoi je doute — votre avis compte
 
 - Le thème monochrome par défaut : trop sobre, ou bien ainsi ?
-- Faut-il un onglet « Découvrir », pour quand on ne sait pas quoi écouter ?
+- La radio d'un morceau : les morceaux proposés vous plaisent-ils ?
 - Le fondu de fin de piste : utile, ou gadget ?
 - Sur téléphone, Listes et Podcasts rangés dans « Plus » : vous les y cherchez ?
 - Les neuf motifs de fond : lesquels ne servent à rien ?
@@ -284,7 +296,10 @@ Trois choses, dans l'ordre d'utilité :
 
 Autant ne pas me le signaler trois fois :
 
-- **Pas d'enchaînement sans blanc** entre deux pistes.
+- **L'enchaînement sans blanc** ne vaut qu'entre deux fichiers de la
+  bibliothèque : les morceaux en ligne et les radios gardent un court blanc.
+- **Le volume égal pendant la lecture** n'existe que sur PC. Sur téléphone, il
+  s'applique aux morceaux téléchargés, au moment de leur conversion en MP3.
 - Les étiquettes **M4A/AAC** ne sont pas lues **sur PC** — les fichiers jouent
   très bien, mais s'affichent sous leur nom. Sur Android, le système les lit
   pour nous, donc le problème n'y est plus.
