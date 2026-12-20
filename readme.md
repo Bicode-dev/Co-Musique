@@ -6,7 +6,7 @@ garder.**
 Un lecteur audio pour Windows, Linux et Android. Pas de compte, pas
 d'abonnement, pas de publicité, pas de télémétrie.
 
-![version](https://img.shields.io/badge/version-1.13.0-8B929C)
+![version](https://img.shields.io/badge/version-1.13.1-8B929C)
 ![plateformes](https://img.shields.io/badge/Windows%20·%20Linux%20·%20Android-8FA0B5)
 ![bêta](https://img.shields.io/badge/bêta-à%20tester-F5C542)
 
@@ -35,9 +35,9 @@ d'abonnement, pas de publicité, pas de télémétrie.
 
 *Le même panneau, onglet Téléchargements : en cours, en attente, en échec et terminés, chacun avec ses boutons, et la file retrouvée après une fermeture.*
 
-<img src="images/05-telephone.png" width="280" alt="Co-Musique sur téléphone : la recherche unique, les morceaux écoutés récemment, le lecteur en capsule (un appui l'ouvre, un glissé change de morceau) et les cinq onglets en verre — Accueil, Bibliothèque, En ligne, Radios, Plus.">
+<img src="images/05-telephone.png" width="280" alt="Co-Musique sur téléphone : la bibliothèque en onglets qu'on fait glisser (En ligne, Favoris, Listes de lecture, Pistes, Albums, Artistes, Dossiers), l'index alphabétique sur le côté et le mini-lecteur en bas.">
 
-*Co-Musique sur téléphone : la recherche unique, les morceaux écoutés récemment, le lecteur en capsule (un appui l'ouvre, un glissé change de morceau) et les cinq onglets en verre — Accueil, Bibliothèque, En ligne, Radios, Plus.*
+*Co-Musique sur téléphone : la bibliothèque en onglets qu'on fait glisser (En ligne, Favoris, Listes de lecture, Pistes, Albums, Artistes, Dossiers), l'index alphabétique sur le côté et le mini-lecteur en bas.*
 
 <img src="images/06-radios.png" width="820" alt="Les radios : recherche pendant la frappe, genres, onglets Découvrir et Favoris, une carte par station avec son format et son débit.">
 
@@ -104,12 +104,14 @@ applications, dont trois veulent un compte et deux vous montrent des pubs.
 - **Un accueil qui montre ce qui joue** : la pochette en grand, la progression
   et les commandes, puis vos morceaux au hasard, les ajouts récents, les plus
   écoutés et vos artistes, en images.
-- **Sur téléphone, tout se fait au pouce** : cinq onglets dans une barre en
-  verre liquide (Accueil, Bibliothèque, En ligne, Radios, Plus), un lecteur
-  en capsule qu'on touche pour ouvrir l'écran de lecture et qu'on glisse sur
-  le côté pour changer de morceau, un écran de lecture qui se redescend du
-  doigt, et le bouton retour d'Android qui revient en arrière au lieu de
-  quitter. L'appui long sur un morceau ouvre ses actions.
+- **Sur téléphone, une interface pensée pour le pouce** : la bibliothèque en
+  onglets qu'on fait glisser (En ligne, Favoris, Listes de lecture, Pistes,
+  Albums, Artistes, Dossiers), un index alphabétique sur le côté, un
+  mini-lecteur toujours en bas, et vos couleurs, ou celles de la pochette.
+  Radios, podcasts, téléchargements et paramètres sont dans le menu « ⋮ ».
+- **Partager vers Co-Musique** (Android) : depuis YouTube, « Partager » puis
+  Co-Musique, et le morceau est récupéré en MP3 en arrière-plan, sans ouvrir
+  l'application.
 - **Tout ce que vous récupérez est en MP3**, sur PC comme sur téléphone, avec
   son titre, son artiste et sa pochette dans le fichier. Rien à régler.
 - **Co-Musique se tait quand Co-Chan lance un anime** (PC) : la musique se met
@@ -126,10 +128,11 @@ applications, dont trois veulent un compte et deux vous montrent des pubs.
 - **Listes en `.m3u`** : export vers `Musique/Co-Musique/Listes`, import de
   `.m3u`, `.m3u8` et `.pls`.
 
-**Vos morceaux restent chez vous, à un endroit que vous connaissez.** Tout vit
-dans `Musique\Co-Musique` — sur PC comme sur téléphone, et vous pouvez choisir
-un autre dossier (Réglages → Bibliothèque → Dossier des données) : Co-Musique
-déplace tout et repart dessus. Un morceau récupéré
+**Vos morceaux restent chez vous, à un endroit que vous connaissez.** Ils
+arrivent dans `Musique\Co-Musique`, sur PC comme sur téléphone. Sur PC, l'index
+et les pochettes y vivent aussi, et vous pouvez choisir un autre dossier
+(Réglages → Bibliothèque → Dossier des données) : Co-Musique déplace tout et
+repart dessus. Un morceau récupéré
 arrive là avec sa pochette et ses étiquettes, rejoint votre bibliothèque, et
 reste un MP3 ordinaire : copiez-le sur une clé, mettez-le sur un autre
 appareil, lisez-le avec autre chose. Désinstallez Co-Musique demain, il y est
@@ -178,7 +181,7 @@ teintes dans les réglages si ça ne vous va pas.)
 
 ### Windows — le plus simple
 
-Téléchargez `comusique-v1.13.0.exe` et lancez-le. Installation dans votre
+Téléchargez `comusique-v1.13.1.exe` et lancez-le. Installation dans votre
 profil, **aucun droit administrateur**. L'outil de récupération est livré
 avec : la partie « En ligne » marche tout de suite.
 
@@ -188,7 +191,7 @@ avec : la partie « En ligne » marche tout de suite.
 
 ### Windows — version portable (un seul .exe)
 
-Téléchargez `comusique-v1.13.0-standalone-portable.exe`, posez-le où vous
+Téléchargez `comusique-v1.13.1-standalone-portable.exe`, posez-le où vous
 voulez (une clé USB, par exemple) et lancez-le. Au premier lancement,
 Co-Musique demande :
 
@@ -205,7 +208,7 @@ toute seule, en remplaçant son `.exe`, sans rien installer.
 
 ### Android
 
-Installez `comusique-v1.13.0.apk`. Autorisez l'accès aux fichiers audio quand on
+Installez `comusique-v1.13.1.apk`. Autorisez l'accès aux fichiers audio quand on
 vous le demande : sans ça, Android renvoie une liste vide sans rien dire et la
 bibliothèque paraît cassée.
 
@@ -215,19 +218,18 @@ bibliothèque paraît cassée.
 > explication. Vos morceaux rangés dans `Musique/Co-Musique` survivent à la
 > désinstallation. À partir de la 1.3.2, rien à faire.
 
-**Une seconde autorisation vaut le détour**, et Co-Musique vous la propose dans
-Réglages → Bibliothèque : « accès à tous les fichiers ». Elle sert à une chose
-et une seule — ranger l'index et les pochettes **à côté de votre musique**,
-dans `Musique/Co-Musique`, au lieu de l'espace privé de l'application qu'Android
-efface à la désinstallation. Vos morceaux, eux, atterrissent dans votre dossier
-Musique dans tous les cas. Refusez-la sans crainte : rien ne cesse de marcher.
-Il faut relancer l'application après l'avoir accordée.
+**Rien d'autre à accorder.** Co-Musique ne demande ni l'accès à tous les
+fichiers, ni le droit d'installer des applications. Vos morceaux arrivent dans
+`Musique/Co-Musique` ; les listes de lecture et l'historique d'écoute restent
+dans l'espace privé de l'application. Les mises à jour passent par
+l'application Co-Menu : Co-Musique vous l'ouvre, il reste à choisir Co-Musique
+puis « Mettre à jour ».
 
 ### Linux
 
 ```bash
-tar xzf comusique-v1.13.0-linux-x64.tar.gz
-cd comusique-v1.13.0-linux-x64
+tar xzf comusique-v1.13.1-linux-x64.tar.gz
+cd comusique-v1.13.1-linux-x64
 ./install.sh          # aucun sudo
 ```
 
@@ -289,7 +291,8 @@ Trois choses, dans l'ordre d'utilité :
 - Le thème monochrome par défaut : trop sobre, ou bien ainsi ?
 - La radio d'un morceau : les morceaux proposés vous plaisent-ils ?
 - Le fondu de fin de piste : utile, ou gadget ?
-- Sur téléphone, Listes et Podcasts rangés dans « Plus » : vous les y cherchez ?
+- Sur téléphone, Radios et Podcasts rangés dans le menu « ⋮ » : vous les y
+  trouvez ?
 - Les neuf motifs de fond : lesquels ne servent à rien ?
 
 ### Ce que je sais déjà
