@@ -6,7 +6,7 @@ garder.**
 Un lecteur audio pour Windows et Android. Pas de compte, pas
 d'abonnement, pas de publicité, pas de télémétrie.
 
-![version](https://img.shields.io/badge/version-1.13.4-8B929C)
+![version](https://img.shields.io/badge/version-1.13.5-8B929C)
 ![plateformes](https://img.shields.io/badge/Windows%20·%20Android-8FA0B5)
 ![bêta](https://img.shields.io/badge/bêta-à%20tester-F5C542)
 
@@ -184,7 +184,7 @@ teintes dans les réglages si ça ne vous va pas.)
 
 ### Windows — le plus simple
 
-Téléchargez `comusique-v1.13.4.exe` et lancez-le. Installation dans votre
+Téléchargez `comusique-v1.13.5.exe` et lancez-le. Installation dans votre
 profil, **aucun droit administrateur**. L'outil de récupération est livré
 avec : la partie « En ligne » marche tout de suite.
 
@@ -194,7 +194,7 @@ avec : la partie « En ligne » marche tout de suite.
 
 ### Windows — version portable (un seul .exe)
 
-Téléchargez `comusique-v1.13.4-standalone-portable.exe`, posez-le où vous
+Téléchargez `comusique-v1.13.5-standalone-portable.exe`, posez-le où vous
 voulez (une clé USB, par exemple) et lancez-le. Au premier lancement,
 Co-Musique demande :
 
@@ -211,7 +211,7 @@ toute seule, en remplaçant son `.exe`, sans rien installer.
 
 ### Android
 
-Installez `comusique-v1.13.4.apk`. Autorisez l'accès aux fichiers audio quand on
+Installez `comusique-v1.13.5.apk`. Autorisez l'accès aux fichiers audio quand on
 vous le demande : sans ça, Android renvoie une liste vide sans rien dire et la
 bibliothèque paraît cassée.
 
@@ -298,8 +298,9 @@ Autant ne pas me le signaler trois fois :
 
 Co-Musique n'a **aucun compte**, n'envoie **aucune donnée d'usage**, et les
 seules connexions sortantes sont celles que vous déclenchez : une recherche de
-radio, un flux RSS que vous ajoutez, un morceau que vous demandez, la
-vérification de mise à jour au démarrage.
+radio, un flux RSS que vous ajoutez, un morceau que vous demandez, les images
+de l'onglet « En ligne » quand vous l'ouvrez sur téléphone (chez YouTube, une
+fois par semaine), la vérification de mise à jour au démarrage.
 
 Vos fichiers ne sont jamais copiés, déplacés ni modifiés. Vos réglages,
 favoris et listes vivent dans `Musique\Co-Musique` : une mise à jour ne les
