@@ -3,11 +3,11 @@
 **Votre musique. Celle qui est sur votre disque — et celle que vous voulez
 garder.**
 
-Un lecteur audio pour Windows, Linux et Android. Pas de compte, pas
+Un lecteur audio pour Windows et Android. Pas de compte, pas
 d'abonnement, pas de publicité, pas de télémétrie.
 
 ![version](https://img.shields.io/badge/version-1.13.2-8B929C)
-![plateformes](https://img.shields.io/badge/Windows%20·%20Linux%20·%20Android-8FA0B5)
+![plateformes](https://img.shields.io/badge/Windows%20·%20Android-8FA0B5)
 ![bêta](https://img.shields.io/badge/bêta-à%20tester-F5C542)
 
 > **⚠ C'est une bêta, et j'ai besoin de vous.**
@@ -226,26 +226,6 @@ fichiers, ni le droit d'installer des applications. Vos morceaux arrivent dans
 dans l'espace privé de l'application. Les mises à jour passent par
 l'application Co-Menu : Co-Musique vous l'ouvre, il reste à choisir Co-Musique
 puis « Mettre à jour ».
-
-### Linux
-
-```bash
-tar xzf comusique-v1.13.1-linux-x64.tar.gz
-cd comusique-v1.13.1-linux-x64
-./install.sh          # aucun sudo
-```
-
-**Deux dépendances ne sont pas dans l'archive :**
-
-```bash
-sudo apt install libgtk-3-0 libmpv2      # Debian / Ubuntu
-sudo pacman -S gtk3 mpv                  # Arch
-sudo dnf install gtk3 mpv-libs           # Fedora
-```
-
-> ⚠ **Sans libmpv, Co-Musique démarre et reste muet, sans message d'erreur.**
-> C'est la panne la plus déroutante de la version Linux. Si vous n'entendez
-> rien, c'est ça.
 
 ---
 
