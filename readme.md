@@ -6,7 +6,7 @@ garder.**
 Un lecteur audio pour Windows, Linux et Android. Pas de compte, pas
 d'abonnement, pas de publicité, pas de télémétrie.
 
-![version](https://img.shields.io/badge/version-1.13.1-8B929C)
+![version](https://img.shields.io/badge/version-1.13.2-8B929C)
 ![plateformes](https://img.shields.io/badge/Windows%20·%20Linux%20·%20Android-8FA0B5)
 ![bêta](https://img.shields.io/badge/bêta-à%20tester-F5C542)
 
@@ -117,6 +117,8 @@ applications, dont trois veulent un compte et deux vous montrent des pubs.
 - **Co-Musique se tait quand Co-Chan lance un anime** (PC) : la musique se met
   en pause dès qu'un épisode démarre. Relancée pendant l'épisode, elle
   continue. Réglages → Lecture pour le désactiver.
+- **Les commandes dans la barre des tâches** (Windows) : la souris sur l'icône
+  de Co-Musique, et précédent, pause et suivant sont sous l'aperçu.
 - **Le mode mini** (petite fenêtre au-dessus des autres) répond à la barre
   d'espace : un clic dessus, espace, pause.
 - **Un panneau des téléchargements** (bouton dans la barre de lecture, avec le
@@ -181,7 +183,7 @@ teintes dans les réglages si ça ne vous va pas.)
 
 ### Windows — le plus simple
 
-Téléchargez `comusique-v1.13.1.exe` et lancez-le. Installation dans votre
+Téléchargez `comusique-v1.13.2.exe` et lancez-le. Installation dans votre
 profil, **aucun droit administrateur**. L'outil de récupération est livré
 avec : la partie « En ligne » marche tout de suite.
 
@@ -191,7 +193,7 @@ avec : la partie « En ligne » marche tout de suite.
 
 ### Windows — version portable (un seul .exe)
 
-Téléchargez `comusique-v1.13.1-standalone-portable.exe`, posez-le où vous
+Téléchargez `comusique-v1.13.2-standalone-portable.exe`, posez-le où vous
 voulez (une clé USB, par exemple) et lancez-le. Au premier lancement,
 Co-Musique demande :
 
@@ -208,7 +210,7 @@ toute seule, en remplaçant son `.exe`, sans rien installer.
 
 ### Android
 
-Installez `comusique-v1.13.1.apk`. Autorisez l'accès aux fichiers audio quand on
+Installez `comusique-v1.13.2.apk`. Autorisez l'accès aux fichiers audio quand on
 vous le demande : sans ça, Android renvoie une liste vide sans rien dire et la
 bibliothèque paraît cassée.
 
